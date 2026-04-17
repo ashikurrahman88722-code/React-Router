@@ -96,18 +96,21 @@ const formatDate = (date) => {
       <div className="bg-gray-50 px-3 md:px-6 py-3 md:py-4 rounded-lg text-center">
         <h3 className="font-bold text-sm md:text-lg">{friend.days_since_contact}</h3>
         <p className="text-[10px] md:text-xs text-gray-500">Days</p>
+        <p className="text-[10px] md:text-xs text-gray-500">ago</p>
       </div>
 
       <div className="bg-gray-50 px-3 md:px-6 py-3 md:py-4 rounded-lg text-center">
-        <h3 className="font-bold text-sm md:text-lg">30</h3>
+        <h3 className="font-bold text-sm md:text-lg">{friend.goal}</h3>
         <p className="text-[10px] md:text-xs text-gray-500">Goal</p>
+        <p className="text-[10px] md:text-xs text-gray-500">for</p>
+        <p className="text-[10px] md:text-xs text-gray-500">met</p>
       </div>
 
       <div className="bg-gray-50 px-3 md:px-6 py-3 md:py-4 rounded-lg text-center">
         <h3 className="font-semibold text-[11px] md:text-sm">
           {formatDate(calculateNextDue(friend.days_since_contact))}
         </h3>
-        <p className="text-[10px] md:text-xs text-gray-500">Next</p>
+        <p className="text-[10px] md:text-xs text-gray-500">Next due date</p>
       </div>
     </div>
   </div>
