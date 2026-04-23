@@ -1,4 +1,7 @@
 # 📘 Friends-find
+
+🔗 Live Demo: https://friends-find.netlify.app/
+
 📝 Description
 
 Friends-find is a modern relationship management web application that helps users keep track of their friends and stay connected. It allows users to monitor interaction frequency, set goals, and log communication activities like calls, texts, and video chats.
